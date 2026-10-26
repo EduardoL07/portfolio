@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ThemedImage from '../../components/ThemedImage.astro';
 import BrandIcon from '../../components/BrandIcon.astro';
+import CoverPonte from '../../components/CoverPonte.astro';
 import { site, links } from '../../data/site';
 import { stepIcons } from '../../data/stepIcons';
 
@@ -48,13 +49,19 @@ const ficha = [
 
     <div class="container" data-reveal>
       <div class="cover">
-        <Image
-          src={data.detailCover ?? data.cover}
-          alt={`Capa do case ${data.title}`}
-          widths={[640, 1280]}
-          sizes="90vw"
-          loading="eager"
-        />
+        {
+          data.coverAnimated === 'ponte' ? (
+            <CoverPonte label={`Capa do case ${data.title}: logo animada`} />
+          ) : (
+            <Image
+              src={data.detailCover ?? data.cover}
+              alt={`Capa do case ${data.title}`}
+              widths={[640, 1280]}
+              sizes="90vw"
+              loading="eager"
+            />
+          )
+        }
       </div>
     </div>
 

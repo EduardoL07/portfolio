@@ -1,0 +1,139 @@
+---
+// Capa animada do case Ponte: a logo da marca em movimento, em loop.
+// O ponto da empresa aparece, o arco atravessa a ponte, o ponto laranja (a pessoa) chega e pulsa;
+// depois tudo some e recomeça. Quem pediu ao sistema menos animação vê a logo parada.
+// O caminho do nome "ponte" é o mesmo do arquivo logo-animada.svg do brandbook.
+interface Props {
+  // Proporção da caixa (a capa da página é 16/9; o card da home é 1198/640)
+  ratio?: string;
+  label?: string;
+}
+
+const { ratio = '16 / 9', label = 'Capa do case Ponte: logo animada' } = Astro.props;
+
+const nome =
+  'M3.36 48.2V15.368H9.264L9.408 20.84L8.784 20.552C9.424 18.664 10.464 17.24 11.904 16.28C13.376 15.288 15.088 14.792 17.04 14.792C19.472 14.792 21.488 15.4 23.088 16.616C24.72 17.832 25.936 19.448 26.736 21.464C27.536 23.48 27.936 25.72 27.936 28.184C27.936 30.648 27.52 32.888 26.688 34.904C25.888 36.92 24.672 38.536 23.04 39.752C21.44 40.968 19.424 41.576 16.992 41.576C15.712 41.576 14.512 41.352 13.392 40.904C12.304 40.456 11.36 39.816 10.56 38.984C9.792 38.152 9.248 37.176 8.928 36.056L9.504 35.576V48.2H3.36ZM15.552 36.584C17.408 36.584 18.864 35.848 19.92 34.376C21.008 32.872 21.552 30.808 21.552 28.184C21.552 25.56 21.008 23.512 19.92 22.04C18.864 20.536 17.408 19.784 15.552 19.784C14.304 19.784 13.232 20.104 12.336 20.744C11.44 21.352 10.736 22.28 10.224 23.528C9.744 24.776 9.504 26.328 9.504 28.184C9.504 30.04 9.744 31.592 10.224 32.84C10.704 34.088 11.392 35.032 12.288 35.672C13.216 36.28 14.304 36.584 15.552 36.584ZM41.9198 41.576C39.3918 41.576 37.1678 41.032 35.2478 39.944C33.3598 38.824 31.8878 37.256 30.8318 35.24C29.8077 33.224 29.2957 30.872 29.2957 28.184C29.2957 25.464 29.8077 23.112 30.8318 21.128C31.8878 19.112 33.3598 17.56 35.2478 16.472C37.1678 15.352 39.3918 14.792 41.9198 14.792C44.4478 14.792 46.6558 15.352 48.5438 16.472C50.4318 17.56 51.8878 19.112 52.9118 21.128C53.9678 23.112 54.4958 25.464 54.4958 28.184C54.4958 30.872 53.9678 33.224 52.9118 35.24C51.8878 37.256 50.4318 38.824 48.5438 39.944C46.6558 41.032 44.4478 41.576 41.9198 41.576ZM41.9198 36.584C43.9038 36.584 45.4238 35.848 46.4798 34.376C47.5678 32.904 48.1118 30.84 48.1118 28.184C48.1118 25.56 47.5678 23.512 46.4798 22.04C45.4238 20.536 43.9038 19.784 41.9198 19.784C39.9358 19.784 38.3998 20.536 37.3118 22.04C36.2238 23.512 35.6798 25.56 35.6798 28.184C35.6798 30.84 36.2238 32.904 37.3118 34.376C38.3998 35.848 39.9358 36.584 41.9198 36.584ZM57.3169 41V15.368H62.8849L63.1249 22.568L62.4049 22.28C62.6609 20.488 63.1889 19.048 63.9889 17.96C64.7889 16.872 65.7649 16.072 66.9169 15.56C68.0689 15.048 69.3329 14.792 70.7089 14.792C72.5969 14.792 74.1809 15.208 75.4609 16.04C76.7729 16.872 77.7649 18.024 78.4369 19.496C79.1089 20.936 79.4449 22.616 79.4449 24.536V41H73.3009V26.504C73.3009 25.064 73.1569 23.848 72.8689 22.856C72.5809 21.864 72.1009 21.112 71.4289 20.6C70.7889 20.056 69.9249 19.784 68.8369 19.784C67.2049 19.784 65.8929 20.36 64.9009 21.512C63.9409 22.664 63.4609 24.328 63.4609 26.504V41H57.3169ZM92.7157 41C90.1557 41 88.2677 40.408 87.0517 39.224C85.8677 38.04 85.2757 36.184 85.2757 33.656V9.368H91.4197V33.08C91.4197 34.264 91.6757 35.096 92.1877 35.576C92.6997 36.024 93.4997 36.248 94.5877 36.248H98.1877V41H92.7157ZM81.2437 20.12V15.368H98.1877V20.12H81.2437ZM111.44 41.576C108.88 41.576 106.656 41.032 104.768 39.944C102.88 38.824 101.424 37.256 100.4 35.24C99.3759 33.224 98.8639 30.872 98.8639 28.184C98.8639 25.496 99.3759 23.16 100.4 21.176C101.424 19.16 102.864 17.592 104.72 16.472C106.608 15.352 108.8 14.792 111.296 14.792C113.728 14.792 115.856 15.336 117.68 16.424C119.536 17.512 120.96 19.08 121.952 21.128C122.944 23.176 123.44 25.64 123.44 28.52V29.912H105.248C105.376 32.152 105.984 33.848 107.072 35C108.192 36.12 109.664 36.68 111.488 36.68C112.864 36.68 114 36.376 114.896 35.768C115.824 35.128 116.464 34.248 116.816 33.128L123.104 33.512C122.4 36.008 121.008 37.976 118.928 39.416C116.88 40.856 114.384 41.576 111.44 41.576ZM105.248 25.784H117.104C116.976 23.704 116.384 22.168 115.328 21.176C114.272 20.152 112.928 19.64 111.296 19.64C109.664 19.64 108.304 20.168 107.216 21.224C106.16 22.28 105.504 23.8 105.248 25.784Z';
+---
+
+<div class="cover-ponte" style={`aspect-ratio: ${ratio}`} role="img" aria-label={label}>
+  <svg class="cover-ponte__arcos" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="640" cy="720" r="260" />
+    <circle cx="640" cy="720" r="370" />
+    <circle cx="640" cy="720" r="480" />
+    <circle cx="640" cy="720" r="590" />
+    <circle cx="640" cy="720" r="700" />
+  </svg>
+  <svg class="cover-ponte__logo" viewBox="0 0 206 64" aria-hidden="true">
+    <defs>
+      <clipPath id="cover-ponte-caixa"><rect width="64" height="64" rx="16" /></clipPath>
+    </defs>
+    <rect width="64" height="64" rx="16" fill="#5a43ee" />
+    <path class="arco" d="M14 40 A18 18 0 0 1 50 40" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" />
+    <circle class="a" cx="14" cy="40" r="6" fill="#fff" />
+    <g clip-path="url(#cover-ponte-caixa)">
+      <circle class="onda" cx="50" cy="40" r="6" fill="none" stroke="#f26b1d" stroke-width="2" />
+    </g>
+    <circle class="b" cx="50" cy="40" r="6" fill="#f26b1d" />
+    <g transform="translate(80 8)">
+      <path class="nome" d={nome} fill="#f3f3f0" />
+    </g>
+  </svg>
+</div>
+
+<style>
+  .cover-ponte {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    overflow: hidden;
+    background: #181815;
+  }
+
+  .cover-ponte__arcos {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #5a43ee;
+    stroke-width: 1.5;
+  }
+
+  .cover-ponte__arcos circle:nth-child(1) { opacity: 0.55; }
+  .cover-ponte__arcos circle:nth-child(2) { opacity: 0.45; }
+  .cover-ponte__arcos circle:nth-child(3) { opacity: 0.35; }
+  .cover-ponte__arcos circle:nth-child(4) { opacity: 0.25; }
+  .cover-ponte__arcos circle:nth-child(5) { opacity: 0.15; }
+
+  .cover-ponte__logo {
+    position: relative;
+    width: clamp(160px, 32%, 412px);
+    height: auto;
+    overflow: visible;
+  }
+
+  .cover-ponte .onda {
+    opacity: 0;
+  }
+
+  /* Ciclo de 6 s: ponto da empresa (0–7%), arco (6–18%), ponto laranja (17–24%), nome (20–30%),
+     onda pulsa duas vezes (26–73%), tudo some no fim (92–100%) e recomeça. */
+  @media (prefers-reduced-motion: no-preference) {
+    .cover-ponte .a {
+      transform-origin: 14px 40px;
+      animation: cp-a 6s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+    }
+
+    .cover-ponte .arco {
+      stroke-dasharray: 57;
+      animation: cp-arco 6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+
+    .cover-ponte .b {
+      transform-origin: 50px 40px;
+      animation: cp-b 6s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+    }
+
+    .cover-ponte .onda {
+      transform-origin: 50px 40px;
+      animation: cp-onda 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .cover-ponte .nome {
+      animation: cp-nome 6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+  }
+
+  @keyframes cp-a {
+    0% { transform: scale(0); }
+    7%, 92% { transform: scale(1); }
+    100% { transform: scale(0); }
+  }
+
+  @keyframes cp-arco {
+    0%, 6% { stroke-dashoffset: 57; }
+    18%, 92% { stroke-dashoffset: 0; }
+    100% { stroke-dashoffset: 57; }
+  }
+
+  @keyframes cp-b {
+    0%, 17% { transform: scale(0); }
+    24%, 92% { transform: scale(1); }
+    100% { transform: scale(0); }
+  }
+
+  @keyframes cp-onda {
+    0%, 26% { opacity: 0; transform: scale(1); }
+    27% { opacity: 0.8; transform: scale(1); }
+    45% { opacity: 0; transform: scale(2.6); }
+    55% { opacity: 0.8; transform: scale(1); }
+    73%, 100% { opacity: 0; transform: scale(2.6); }
+  }
+
+  @keyframes cp-nome {
+    0%, 20% { clip-path: inset(0 100% 0 0); transform: translateX(-6px); }
+    30%, 92% { clip-path: inset(0 0 0 0); transform: none; }
+    100% { clip-path: inset(0 100% 0 0); transform: translateX(-6px); }
+  }
+</style>

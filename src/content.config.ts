@@ -15,6 +15,8 @@ const cases = defineCollection({
       cover: image(),
       // Capa da página do case (se faltar, usa a mesma da home)
       detailCover: image().optional(),
+      // Capa animada no lugar da imagem (home e página do case). A imagem continua sendo usada no preview de compartilhamento e no "próximo case".
+      coverAnimated: z.enum(['ponte']).optional(),
       // Link do projeto no Behance (sem ele, o CTA aponta para o perfil)
       behance: z.string().url().optional(),
       role: z.string(),

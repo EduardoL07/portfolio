@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import CoverPonte from '../components/CoverPonte.astro';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import foto from '../assets/images/foto.jpg';
@@ -69,7 +70,13 @@ const pad = (n: number) => String(n).padStart(2, '0');
                 </div>
               </div>
               <div class="case-card__cover">
-                <Image src={item.data.cover} alt={`Capa do case ${item.data.title}`} widths={[640, 1198, 2396]} sizes="(min-width: 900px) 84vw, 90vw" loading={i === 0 ? 'eager' : 'lazy'} />
+                {
+                  item.data.coverAnimated === 'ponte' ? (
+                    <CoverPonte ratio="1198 / 640" label={`Capa do case ${item.data.title}: logo animada`} />
+                  ) : (
+                    <Image src={item.data.cover} alt={`Capa do case ${item.data.title}`} widths={[640, 1198, 2396]} sizes="(min-width: 900px) 84vw, 90vw" loading={i === 0 ? 'eager' : 'lazy'} />
+                  )
+                }
               </div>
             </a>
           </li>
