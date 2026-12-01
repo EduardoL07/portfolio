@@ -48,7 +48,7 @@ sections:
     image: ../../assets/images/iwork/solucao.png
   - label: Resultados
     title: Quase três vezes mais rápido no balcão.
-    body: "Os números vêm do uso real, medido com PostHog entre 10/10 e 30/11/2026. O tempo do sistema antigo é uma estimativa da equipe."
+    body: "Os números vêm do uso real, medido com PostHog. O tempo do sistema antigo é uma estimativa da equipe."
     card:
       tag: Uso real
       title: De cerca de 8 minutos para 2 min 46 s.
