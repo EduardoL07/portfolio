@@ -1,6 +1,6 @@
 ---
 title: Assistente de Sala
-order: 3
+order: 4
 year: "2025"
 tags: ["Dashboard", "Design System", "UI"]
 summary: O Assistente de Sala é uma plataforma inteligente criada para apoiar professores no gerenciamento e na avaliação de atividades acadêmicas.

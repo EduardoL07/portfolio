@@ -1,6 +1,6 @@
 ---
 title: Redecora AI
-order: 1
+order: 2
 year: "2026"
 tags: ["Mobile App", "IA", "UX Research"]
 summary: App que usa IA para redecorar ambientes a partir de uma foto e conecta cada sugestão a móveis reais para comprar. Do discovery ao teste de usabilidade.

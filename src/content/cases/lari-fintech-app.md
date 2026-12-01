@@ -1,6 +1,6 @@
 ---
 title: Lari Fintech App
-order: 2
+order: 3
 year: "2025"
 tags: ["Mobile App", "Fintech", "UI/UX"]
 summary: A Lari é uma fintech criada para tornar a vida financeira mais simples para quem vive, viaja e transaciona pelo mundo.
