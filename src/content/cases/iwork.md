@@ -6,6 +6,7 @@ tags: ["Web App", "SaaS", "Dashboard"]
 summary: Sistema de ordens de serviço de uma assistência técnica Apple. Abrir uma OS levava cerca de 8 minutos no sistema antigo e hoje leva 2 min 46 s, medido no uso real.
 cover: ../../assets/images/iwork.png
 detailCover: ../../assets/images/iwork/capa.png
+behance: https://www.behance.net/gallery/259305535/iWorkOS-Sistema-de-ordens-de-servico
 role: Product Designer + build
 duration: 7 semanas em uso
 tools: Figma · Next.js · PostHog
